@@ -1,0 +1,215 @@
+?   	golabs/lab01/task01	[no test files]
+?   	golabs/lab01/task02	[no test files]
+?   	golabs/lab01/task03	[no test files]
+?   	golabs/lab01/task04	[no test files]
+?   	golabs/lab01/task05	[no test files]
+?   	golabs/lab01/task06	[no test files]
+?   	golabs/lab02/task01	[no test files]
+?   	golabs/lab02/task02	[no test files]
+?   	golabs/lab02/task03	[no test files]
+?   	golabs/lab02/task04	[no test files]
+?   	golabs/lab02/task05	[no test files]
+?   	golabs/lab02/task06	[no test files]
+?   	golabs/lab03/task01	[no test files]
+?   	golabs/lab03/task02	[no test files]
+?   	golabs/lab03/task03	[no test files]
+ok  	golabs/lab03/mathutils	0.003s
+ok  	golabs/lab03/stringutils	0.004s
+?   	golabs/lab03/task04	[no test files]
+?   	golabs/lab03/task05	[no test files]
+?   	golabs/lab03/task06	[no test files]
+?   	golabs/lab04/task01	[no test files]
+?   	golabs/lab04/task02	[no test files]
+?   	golabs/lab04/task03	[no test files]
+?   	golabs/lab04/task04	[no test files]
+?   	golabs/lab04/task05	[no test files]
+?   	golabs/lab04/task06	[no test files]
+?   	golabs/lab05/task01	[no test files]
+?   	golabs/lab05/task02	[no test files]
+?   	golabs/lab05/task03	[no test files]
+?   	golabs/lab05/task04	[no test files]
+?   	golabs/lab05/task05	[no test files]
+?   	golabs/lab05/task06	[no test files]
+?   	golabs/lab06/task01	[no test files]
+?   	golabs/lab06/task02	[no test files]
+?   	golabs/lab06/task03	[no test files]
+?   	golabs/lab06/task05	[no test files]
+?   	golabs/lab06/task04	[no test files]
+?   	golabs/lab06/task06	[no test files]
+?   	golabs/lab07/chat	[no test files]
+?   	golabs/lab07/client	[no test files]
+?   	golabs/lab07/http	[no test files]
+?   	golabs/lab07/server	[no test files]
+ok  	golabs/lab08/api	0.004s
+?   	golabs/lab08/server	[no test files]
+?   	golabs/lab09/client	[no test files]
+ok  	golabs/lab09/auth	0.003s
+?   	golabs/lab09/server	[no test files]
+?   	golabs/lab10/aes	[no test files]
+?   	golabs/lab10/hash	[no test files]
+?   	golabs/lab10/signature	[no test files]
+?   	golabs/lab10/tls	[no test files]
+ok  	golabs/lab10/secure	0.003s
+
+Smoke runs (exit code and actual output):
+./lab01/task01: exit=0
+30.11.2026 14:24:14
+
+./lab01/task02: exit=0
+10 2.5 Go true
+
+./lab01/task03: exit=0
+10 2.5 Go true
+
+./lab01/task04: exit=0
+17 7 60 2 2
+
+./lab01/task05: exit=0
+7.8 3.2
+
+./lab01/task06: exit=0
+5.333333333333333
+
+./lab02/task01: exit=0
+Чётное
+
+./lab02/task02: exit=0
+Negative Zero Positive
+
+./lab02/task03: exit=0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+./lab02/task04: exit=0
+6
+
+./lab02/task05: exit=0
+12
+
+./lab02/task06: exit=0
+3.5
+
+./lab03/task01: exit=0
+120
+
+./lab03/task02: exit=0
+720
+
+./lab03/task03: exit=0
+тевирП
+
+./lab03/task04: exit=0
+[1 2 3 4 5]
+
+./lab03/task05: exit=0
+[1 2 4 5 6]
+
+./lab03/task06: exit=0
+Программирование
+
+./lab04/task01: exit=0
+Анна 20
+Иван 21
+Олег 22
+
+./lab04/task02: exit=0
+20.5
+
+./lab04/task03: exit=0
+map[Иван:21]
+
+./lab04/task04: exit=0
+ПРИВЕТ МИР
+
+./lab04/task05: exit=0
+Количество чисел: 6
+
+./lab04/task06: exit=0
+3
+2
+1
+
+./lab05/task01: exit=0
+Иван 20
+
+./lab05/task02: exit=0
+Иван 21
+
+./lab05/task03: exit=0
+28.274333882308138
+
+./lab05/task04: exit=0
+12 12.566370614359172
+
+./lab05/task05: exit=0
+12
+12.566370614359172
+
+./lab05/task06: exit=0
+Go — Автор
+
+./lab06/task01: exit=0
+94
+21
+3
+40
+72
+Сумма 55
+Факториал 120
+
+./lab06/task02: exit=0
+0
+1
+1
+2
+3
+5
+8
+13
+21
+34
+
+./lab06/task03: exit=0
+47
+76
+47: остаток 1
+91
+76: остаток 0
+91: остаток 1
+81
+81: остаток 1
+91
+70
+91: остаток 1
+2
+70: остаток 0
+11
+2: остаток 0
+62
+11: остаток 1
+62: остаток 0
+35
+35: остаток 1
+
+./lab06/task04: exit=0
+100000
+
+./lab06/task05: exit=0
+/ 4
+- 9
+* 36
++ 15
+
+./lab06/task06: exit=0
+Количество воркеров: loop rekroW
+gnaloG
+тевирП
+
